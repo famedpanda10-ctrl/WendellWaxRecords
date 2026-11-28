@@ -14,9 +14,8 @@
 <body id="top">
   <header class="site-header">
     <div class="header-inner">
-      <nav class="main-nav main-nav-left" aria-label="Home, about and merch navigation">
+      <nav class="main-nav main-nav-left" aria-label="Home and merch navigation">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
         <a href="merch.html">Merch</a>
       </nav>
       <a class="brand" href="index.html" aria-label="Wendell Wax Records home">
@@ -36,7 +35,7 @@
   </header>
 
   <main>
-    <section class="turntable-showcase" aria-labelledby="turntable-title">
+    <section class="turntable-showcase" id="turntable" aria-labelledby="turntable-title">
       <div class="turntable-copy">
         <p class="eyebrow">Now in rotation</p>
         <h1 id="turntable-title">On the<br>Turntable</h1>
@@ -71,6 +70,17 @@
           <span class="tonearm-head"></span>
         </div>
       </div>
+    </section>
+
+    <section class="about-section page-section" id="about" aria-labelledby="about-title">
+      <div class="about-content">
+        <div class="section-kicker">A little about us</div>
+        <p class="eyebrow">Good records. Good people.</p>
+        <h1 id="about-title">Made for the<br>love of listening.</h1>
+        <p class="about-copy">Wendell Wax is a home for the records that stay with you, the ones you forgot you loved, and the next favorite you haven't found yet. Come dig through the crates, share a recommendation, and stay for another side.</p>
+        <a class="text-link" href="#turntable">See what's spinning <span aria-hidden="true">→</span></a>
+      </div>
+      <img class="about-image" src="images/about-wendell-wax.jpg" alt="A person walking a dog past the Wendell Wax Records sign" loading="lazy">
     </section>
 
     <section class="contact-section page-section" id="contact" aria-labelledby="contact-title">
